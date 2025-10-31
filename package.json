@@ -7,7 +7,7 @@
     "dev": "tsx watch src/server.ts",
     "knex": "node --import tsx ./node_modules/knex/bin/cli.js"
   },
-  "author": "tsx",
+  "author": "Evelyn Bezerra",
   "license": "ISC",
   "type": "module",
   "dependencies": {
